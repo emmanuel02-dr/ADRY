@@ -1,0 +1,31 @@
+
+using System.Runtime.CompilerServices;
+
+Console.WriteLine("ingrese que condicion del vehiculo decea saber ");
+string sabercondicion = Console.ReadLine();
+switch (sabercondicion)
+
+{
+    case           "1":
+    case "modelo": Console.WriteLine("el modelo del vehiculo F2"); 
+    break;
+    case           "2":
+    case "marca": Console.WriteLine("la marca del vehiculo es ferrari "); 
+    break;
+    case           "3":
+    case "matricula": Console.WriteLine("33746383"); 
+    break;
+    case           "4":
+    case "dueno": Console.WriteLine("y lo compro en cyber dealer"); 
+    break;
+    case           "5":
+    case "ano": Console.WriteLine("con garantia de un ano de motor"); 
+    break;
+    case           "6":
+    case "estado": Console.WriteLine("recien importado"); 
+    break;
+}
+
+
+
+

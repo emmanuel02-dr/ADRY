@@ -1,0 +1,14 @@
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\bin\Debug\net9.0\AdryPOO.exe
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\bin\Debug\net9.0\AdryPOO.deps.json
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\bin\Debug\net9.0\AdryPOO.runtimeconfig.json
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\bin\Debug\net9.0\AdryPOO.dll
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\bin\Debug\net9.0\AdryPOO.pdb
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\obj\Debug\net9.0\AdryPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\obj\Debug\net9.0\AdryPOO.AssemblyInfoInputs.cache
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\obj\Debug\net9.0\AdryPOO.AssemblyInfo.cs
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\obj\Debug\net9.0\AdryPOO.csproj.CoreCompileInputs.cache
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\obj\Debug\net9.0\AdryPOO.dll
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\obj\Debug\net9.0\refint\AdryPOO.dll
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\obj\Debug\net9.0\AdryPOO.pdb
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\obj\Debug\net9.0\AdryPOO.genruntimeconfig.cache
+C:\Users\emmanuel\OneDrive\Documentos\AdryPOO\obj\Debug\net9.0\ref\AdryPOO.dll
